@@ -1,8 +1,21 @@
+![Portfolio — STATIC WEB EDITION](docs/portfolio/cover.svg)
+
 # Personal Portfolio | HTML & CSS
 
-**HTML · CSS · JavaScript**
+`HTML` &nbsp; `CSS` &nbsp; `JavaScript`
 
 An earlier static developer portfolio demonstrating responsive layout, project cards and personal-profile presentation.
+
+[Explore the source](#explore-the-source) · [Run locally](#run-locally) · [Project notes](#project-notes) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Portfolio archive | What to explore |
+| :--- | :--- |
+| **HTML layout** | Responsive CSS |
+| **JavaScript interactions** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -23,4 +36,6 @@ python -m http.server 8000
 
 Open http://localhost:8000/My%20Portfolio/. This is an earlier portfolio snapshot, not a current résumé.
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
